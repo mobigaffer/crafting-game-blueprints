@@ -1,0 +1,29 @@
+{
+    "blueprints": [
+        {
+            "name": "Stone House",
+            "description": "A stone house with a tiled roof and a garden.",
+            "code": "CG1:rY_LDQIxDERnMCQyIZ8zVABn6qAO2qBz7FWQInYRK8TBeZE9M4mZkbAHSAFFJgbxStgIDypcwYQaqYzErrMG1i2sgs0roXUFzaOmPxtZvNs5ZhRjWeCQ4R7pvp4V5A85-sMup5Z9i6-emKdtZzOa_7iUMfz33eue64d3X1rX3AYNm2Y2wd16dsODdlye"
+        },
+        {
+            "name": "School",
+            "description": "A brick school with a bell tower and a flag.",
+            "code": "CG1:tVBJbsMwDBxS0GLAkuPYOenme36aN-QfeUT-UDQfyRhmCwd220ORw4hDSjMiKQOOaIHkHBpRCKHkarwhTx1vu6btO_0BI8bI90S0mLLAETEnxgbB8pAV_S5GnL81WjTLjDk37lYeUgR9oaoI836TO9N4i_pe75NHrDFLpUNNbci-DZV72cU8p1_14Vc9-F_2sztTeZ3pP15zT-MfOut94qwTf55K9tNFWNQqfLBawmJUKdrFYlRs6bTBTTaFAwuGuxwcPiUIHl_H4PCxhKs8AQ"
+        },
+        {
+            "name": "Tree House",
+            "description": "A house up in a big tree, with a stair to climb to it.",
+            "code": "CG1:nVHLTsQwDLSd1kmrqEJixWFvXLmyHwA_AFc48wNI3PaCxJczSdxsH7tlxcH1eDwTOw1HuqNIdB-ZdsrUqaMe0QF_gLtVQS10BPaGfxgfMSIXvRHfhgfgL8N74MfYo7-MQIzeOpf-XpGxRUCknHocG-JJ3SRu2sc8voKb-7TiMqunQ57FQ7qTml4HO2tY4LEfBXqhl-j-6dMJd9p7iUtf6fkmUDvRX-cruYX3aeHf8iX9m-nP6VL_E9Eg3r3r2Au1OSOo8VKQT5hTVsmaJn1VvAN_Tt1W9LA61Y0IrFSPA-bxVKgyr6WP6oLHVdQWlnbpFApWtZOd3GrWuBGXyqaZSk1DfNFXb4I5xqfJZYc5D9bNvHLCG_eTDY-78n-vX9HVNyxT_nrD1_FmuQrlnShk7-EX"
+        },
+        {
+            "name": "Modern House",
+            "description": "Two white floors, glass walls and a pool.",
+            "code": "CG1:xZDBCsIwEERn3MTUraQqgof1Yq9-h5_lQa899JcbNKIg2iiCh8lb2LwhhEvUWIBBhGymmfSu4Qfz1atMGd5kg8PMYb8l1sbojaBNEBKrlBBfMO8leWKKjr8rcN_KehdHeBPP3CmkdcVnjRPTI5864wgv9xT9P-Xy73kUj-0cviCrAQ"
+        },
+        {
+            "name": "Tower",
+            "description": "A round stone tower with a pointed roof.",
+            "code": "CG1:7VBBDsIwDEvqZhViWnsC8QAOfIQ_cELi_4_AWYaY0C4bEicOruvYjtTqTk6yFwEgHWHVBDX1hCjZKvpCDoA65u6D2UNowQS_syPMT_Cd88zWjnaourJjW_Ir3r52fxqW362DSqGnC73ofNf9_8NP_gHMgxqckw3MkwPMT3P3Ac8rdSA3kwRtdFryWVOxNnpx-5i9com9PNtzaXwHXU9kZtF8d2ijd6Uu5EK-dSqPN46Q-3ienw"
+        }
+    ]
+}
